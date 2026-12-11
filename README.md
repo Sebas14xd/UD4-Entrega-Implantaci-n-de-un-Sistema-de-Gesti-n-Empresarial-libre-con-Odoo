@@ -21,4 +21,3 @@ docker compose down
 - `docker-compose.yml`
 - `config/odoo.conf`
 - `secrets/postgres_password.txt`
-- `ENTREGA.md`
